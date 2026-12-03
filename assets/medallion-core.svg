@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-210 -210 420 420">
+<defs>
+  <g id="gold"><circle cy="-116" r="19" fill="#bda283" stroke="#344459" stroke-width="1.6"/><circle cy="-116" r="14.9" fill="#e7d5a7" stroke="#97876c"/><path d="M-10 -123q3 -5 10 -5" fill="none" stroke="#f6eed3"/></g>
+  <g id="beads"><circle cx="-12" cy="-104" r="12" fill="#af85b4" stroke="#584c70"/><circle cy="-91" r="10.6" fill="#68a7c9" stroke="#375572"/></g>
+  <g id="jade"><circle cy="-78" r="8.6" fill="#6bb69e" stroke="#315b63"/></g>
+  <g id="petal"><ellipse cy="-33" rx="23" ry="27" fill="#8fcac1" stroke="#3a747d" stroke-width="1.3"/><ellipse cy="-33" rx="19" ry="23" fill="none" stroke="#c9dfcd" stroke-width=".8"/></g>
+</defs>
+<g fill="none" stroke="#93a6ae"><circle r="115" stroke-width="1.3"/><circle r="90.5"/><circle r="78"/><circle r="69" stroke-width=".85"/></g>
+<use href="#beads" transform="rotate(22.5)"/>
+<use href="#beads" transform="rotate(67.5)"/>
+<use href="#beads" transform="rotate(112.5)"/>
+<use href="#beads" transform="rotate(157.5)"/>
+<use href="#beads" transform="rotate(202.5)"/>
+<use href="#beads" transform="rotate(247.5)"/>
+<use href="#beads" transform="rotate(292.5)"/>
+<use href="#beads" transform="rotate(337.5)"/>
+<use href="#gold" transform="rotate(0)"/>
+<use href="#gold" transform="rotate(45)"/>
+<use href="#gold" transform="rotate(90)"/>
+<use href="#gold" transform="rotate(135)"/>
+<use href="#gold" transform="rotate(180)"/>
+<use href="#gold" transform="rotate(225)"/>
+<use href="#gold" transform="rotate(270)"/>
+<use href="#gold" transform="rotate(315)"/>
+<use href="#jade" transform="rotate(0)"/>
+<use href="#jade" transform="rotate(45)"/>
+<use href="#jade" transform="rotate(90)"/>
+<use href="#jade" transform="rotate(135)"/>
+<use href="#jade" transform="rotate(180)"/>
+<use href="#jade" transform="rotate(225)"/>
+<use href="#jade" transform="rotate(270)"/>
+<use href="#jade" transform="rotate(315)"/>
+<use href="#petal" transform="rotate(45)"/>
+<use href="#petal" transform="rotate(135)"/>
+<use href="#petal" transform="rotate(225)"/>
+<use href="#petal" transform="rotate(315)"/>
+<circle r="34.5" fill="#80638e" stroke="#433f61" stroke-width="1.6"/>
+<circle r="27" fill="#b08ab8" stroke="#655578" stroke-width="1.3"/>
+<path d="M0 -26 18 -18 26 0 18 18 0 26 -18 18 -26 0 -18 -18Z M0 -26 18 0 0 26 -18 0Z M-18 -18 0 -12 18 -18 M-18 18 0 12 18 18" fill="none" stroke="#805d8a" stroke-width=".95"/>
+
+</svg>
