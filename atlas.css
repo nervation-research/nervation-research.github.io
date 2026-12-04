@@ -75,5 +75,5 @@ body[data-chapter] .page-rail{--surface:var(--field);--pigment:var(--type);--acc
 .page-rail a:focus-visible{outline-offset:-2px;outline-color:var(--accent)}
 .page-rail [aria-current] span{font-weight:bold}
 @media(hover:hover){.page-rail:hover span{max-width:10em;opacity:1;margin-left:10px}}
-@media(max-width:640px){.page-rail{left:1px}.area-links{width:90%}.study .cap-row,.intro-grid,.research-grid,.contact-bottom{padding-inline:10px}}
+@media(max-width:640px){.page-rail{display:none}.area-links{width:90%}.study .cap-row,.intro-grid,.research-grid,.contact-bottom{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
